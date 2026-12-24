@@ -1,0 +1,8 @@
+{
+  "pruefungen": [
+    { "name": "Webseite", "typ": "http", "url": "https://www.python.org" },
+    { "name": "SSH", "typ": "port", "host": "localhost", "port": 22 },
+    { "name": "Zertifikat", "typ": "zertifikat", "host": "www.python.org", "min_tage": 14 },
+    { "name": "Speicher", "typ": "speicher", "pfad": "/", "max_prozent": 90 }
+  ]
+}

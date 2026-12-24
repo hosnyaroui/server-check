@@ -1,0 +1,9 @@
+[Unit]
+Description=Server und Dienste prüfen
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+ExecStart=/usr/bin/python3 /opt/server-check/server_check.py /etc/server-check.json
